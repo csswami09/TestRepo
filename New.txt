@@ -1,1 +1,31 @@
-new
+Create a repo on the GitHub then clone that repo on the local machine. Then do changes on the local repo and submit those changes to the GitHub repo.
+
+
+Step 1 -> create a repo on the GitHub
+Step 2 -> clone the GitHub repo on local machine  
+		git clone https://github.com/csswami09/FrontEndProject.git
+Step 3 -> Open local repo in the vs code
+step 4 -> create a file in the repo and add some data.
+Step 5 -> Submit these changes to the GitHub repo
+		git add .
+		git commit -m "added files"
+		git push
+
+Step 6 -> create a new file and add some data on the git hub and commit it.
+
+Step 7 -> pull the latest changes of GitHub repo in the local repo
+		git pull
+
+
+Step 8 create a new branch called "developer"
+	git branch developer	- create a new branch
+	git branch	-	 list the branches
+	git checkout developer	-switch to the branch
+
+Step 9 submit these changes to the GitHub with new branch called "developer"(Dont merge these changes to the main branch)
+		git add .
+		git commit -m "added"
+		git push --set-upstream origin developer
+
+
+
